@@ -322,8 +322,8 @@ hl.window_rule({
 })
 
 hl.monitor({
-    output = "eDP-1",
-    mode = "1366x768@60",
+    output = "HDMI-A-1",
+    mode = "1920x1080@60",
     position = "0x0",
     scale = "1",
 })
@@ -339,8 +339,8 @@ hl.config({
         border_size = 3,
         -- https://wiki.hypr.land/Configuring/Variables/#variable-types for info about colors
         col = {
-            active_border = { colors = { "rgba(00f2ffee)", "rgba(ff00ffee)" }, angle = 45 },
-            inactive_border = "rgba(1a1a2aaa)",
+            active_border = { colors = { "rgba(ff1a1aee)", "rgba(7a0000ee)" }, angle = 45 },
+            inactive_border = "rgba(4a0000aa)",
         },
         -- Set to true enable resizing windows by clicking and dragging on borders and gaps
         resize_on_border = true,
@@ -354,13 +354,13 @@ hl.config({
         rounding = 12,
         rounding_power = 2,
         -- Change transparency of focused and unfocused windows
-        active_opacity = 0.85,
-        inactive_opacity = 0.75,
+        active_opacity = 1.0,
+        inactive_opacity = 0.92,
         shadow = {
             enabled = true,
             range = 25,
             render_power = 4,
-            color = "rgba(ff00ff66)",
+            color = "rgba(ff1a1a66)",
         },
         -- https://wiki.hypr.land/Configuring/Variables/#blur
         blur = {
